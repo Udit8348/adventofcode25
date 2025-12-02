@@ -1,0 +1,39 @@
+# Build directories
+build/
+target/
+bin/
+obj/
+out/
+
+# Compiled files
+*.o
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+
+# Rust
+Cargo.lock
+**/*.rs.bk
+
+# C++
+*.out
+*.app
+
+# IDE
+*.vscode/
+.vscode/*
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Debug files
+*.dSYM/
+*.pdb

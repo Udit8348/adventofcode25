@@ -1,0 +1,22 @@
+# Usage
+
+Compile a file:
+```bash
+make build name=filename
+```
+
+Compile and run:
+```bash
+make run name=filename
+```
+
+Clean up:
+```bash
+make clean name=filename
+```
+
+## Notes
+
+- Omit the `.cpp` extension when specifying the filename
+- Default file is `one.cpp` if no name is provided
+- Compiles with C++17 standard
